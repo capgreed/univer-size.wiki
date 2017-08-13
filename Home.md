@@ -11,4 +11,4 @@ Je pense que tu connais la manip , si tu veux des exemples j'en ai ;-)
 
 Hop me voilà connecté.
 
-http://www.ebay.fr/itm/Poele-induction-Granit-BAUMALU-28-CM-qualite-ROBUSTE-INDEFORMABLE-/252444205114?hash=item3ac6d8e03a:g:7H0AAMXQVT9SuL-h
+cool !
