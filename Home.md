@@ -9,3 +9,4 @@ Tu devras consigner ici la méthodologie précise d'installation de l'environmen
 -éventuellement des precision sur les version JRE qu'on va utiliser etc ...
 Je pense que tu connais la manip , si tu veux des exemples j'en ai ;-)
 
+Hop me voilà connecté.
