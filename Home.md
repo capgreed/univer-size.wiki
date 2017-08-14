@@ -41,9 +41,9 @@ Pour reconfigurer l'email ;
 
 Voila la configuration est faite ...
 
-Il ne reste plus qu'a creer un dossier git a l'endroit que vous souhaitez , puis naviguez dans le terminal 
+Il ne reste plus qu'a creer un dossier git a l'endroit que vous souhaitez , 
 
-jusqu'a l'adresse de ce dossier git et tapez ;
+puis naviguez dans le terminal jusqu'a l'adresse de ce dossier git et tapez ;
 
 > git init 
 
