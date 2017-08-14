@@ -27,9 +27,9 @@ taper les commandes suivantes dans votre shell ;
 
 > git config -l
 
-( vous permet de visualiser le nom et l'email attachés aux merge requests et aux uploads , on va donc 
+( vous permet de visualiser le nom et l'email attachés aux merge requests et aux uploads , 
 
-reconfigurer cela si les informations sont incorrectes ) 
+on va donc reconfigurer cela si les informations sont incorrectes ) 
 
 Pour reconfigurer le nom ;
 
