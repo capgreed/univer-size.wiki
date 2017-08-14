@@ -51,4 +51,4 @@ Ce dossier sera maintenant votre repository git central pour le projet !
 
 Maintenant il ne reste plus qu'a downloader le projet a travers git , pour cela taper ;
 
-> git clone
+> git clone https://github.com/capgreed/univer-size.git
