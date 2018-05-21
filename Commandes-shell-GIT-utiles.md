@@ -88,6 +88,10 @@ On se place en mode insertion , sinon on ne pourra rien écrire .
 
 Pour sortir du mode insertion .
 
+> :wq
+
+Permet de sauvegarder et quitter vi .
+
 > git push -u origin issue#94    
 
 Enfin on pousse sur le repository distant le commit avec un message propre .
