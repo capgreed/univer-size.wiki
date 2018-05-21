@@ -1,6 +1,6 @@
 > git add *
 
-Cette commande vous permettra d'ajouter Tous les fichiers visibles ou invisibles du repository git , sauf ceux qui commencent par un point .
+Cette commande vous permettra d'ajouter tous les fichiers visibles ou invisibles du repository git , sauf ceux qui commencent par un point .
 
 > git status
 
