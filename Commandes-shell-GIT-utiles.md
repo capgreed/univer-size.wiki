@@ -22,6 +22,10 @@ Permet d'indiquer au repository git local l'adresse distante du repository centr
 
 Permet de "pousser" ( uploader sur le repository distant ) le projet qu'on a commencé en local .
 
+> git push -u origin issue#23   
+
+De la même façon permet de pousser sur le repository distant la branche issu#23 .
+
 > git diff
 
 Pour voir les changements effectués a l'index avant de commiter 
