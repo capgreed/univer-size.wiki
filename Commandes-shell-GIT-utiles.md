@@ -4,7 +4,7 @@ Cette commande vous permettra d'ajouter Tous les fichiers visibles ou invisibles
 
 > git status
 
-Donne une preview des modifications non commitées sur la branche .
+Permet de savoir sur quelle branche on est et donne une preview des modifications non commitées sur la branche .
 
 > git branch
 
@@ -32,16 +32,24 @@ Permet de commiter un changement en spécifiant les modifications faites a la br
 
 > git checkout -b changes#1 
 
-Permet de switcher de la branche sur laquelle on est sur sur la branche changes#1 .
+Permet de créer la nouvelle branche changes#1 et de switcher de la branche sur laquelle on est sur sur la branche changes#1 .
 
 > git checkout master
 
 Permet de revenir sur la branche principale .
 
+> git branch -D changes#1
+
+Permet d'effacer la branche changes#1 .
+
 > gitk 
 
-Permet de démarrer le Visualiseur graphique des branches .
+Permet de démarrer le Visualiseur/Editeur  graphique des branches .
 
 > git pull 
 
-Permet de récupérer sur le repository distant tous les changements qui ont été fait par les autres développeurs  ( elle fait la meme chose que git fetch + git merge ) .
+Permet d'envoyer sur le repository distant tous les changements qui ont été fait en local ( elle fait la meme chose que git fetch + git merge ) .
+
+> git reset --hard HEAD 
+
+Fait revenir le projet au moment du plus récent commit .
