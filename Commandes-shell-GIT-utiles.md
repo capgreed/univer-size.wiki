@@ -18,7 +18,7 @@ Permet d'effectuer le premier commit quand on démarre un projet annexe .
 
 > git remote add origin https://github.com/capgreed/univer-size.git
 
-Permet d'indiquer au repository git local l'adresse distante du repository central GitHub choisi pour poster le projet ( univer-size ici )
+Permet d'indiquer au repository git local l'adresse distante du repository central GitHub choisi pour poster le projet ( univer-size ici ) .
 
 > git push -u origin master
 
@@ -30,7 +30,7 @@ De la même façon permet de pousser sur le repository distant la branche issue#
 
 > git diff
 
-Pour voir les changements effectués a l'index avant de commiter 
+Pour voir les changements effectués a l'index avant de commiter .
 
 > git commit -a -m ' added the User.java class' 
 
