@@ -1,5 +1,3 @@
-# Bienvenue sur le wiki de univerSize!
-
 # I) Installation de l'environnement de développement sur mac :
 
 ## a) Installation de git sur sa machine
