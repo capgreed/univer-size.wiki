@@ -1,3 +1,5 @@
+## a) Commandes les plus utilisées 
+
 > git add *
 
 Cette commande vous permettra d'ajouter tous les fichiers visibles ou invisibles du repository git , sauf ceux qui commencent par un point .
@@ -57,3 +59,35 @@ Permet d'envoyer sur le repository distant tous les changements qui ont été fa
 > git reset --hard HEAD 
 
 Fait revenir le projet au moment du plus récent commit .
+
+## b) Modification des messages de commits ( uniquement APRES avoir commité ! )
+
+> git log
+
+Pour voir l'état du commit .
+
+> git commit --amend    
+
+Effectuer des modifications sur le message de commit .
+
+> export EDITOR=vi 
+
+Choix de l'editeur du message normé de commit ( nb on pourrait utiliser sublime text , mais vi est plus traditionnel ) .
+
+> vi 
+
+On e'marre l'éditeur vi .
+
+> i 
+
+On se place en mode insertion , sinon on ne pourra rien écrire .
+
+> "on ecrit ce qu'on veut " 
+
+> echap 
+
+Pour sortir du mode insertion .
+
+> git push -u origin issue#94    
+
+Enfin on pousse sur le repository distant le commit avec un message propre .
