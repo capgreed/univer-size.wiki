@@ -26,7 +26,7 @@ Permet de "pousser" ( uploader sur le repository distant ) le projet qu'on a com
 
 > git push -u origin issue#23   
 
-De la même façon permet de pousser sur le repository distant la branche issu#23 .
+De la même façon permet de pousser sur le repository distant la branche issue#23 .
 
 > git diff
 
