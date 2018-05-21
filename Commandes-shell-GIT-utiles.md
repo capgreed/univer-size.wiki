@@ -76,7 +76,7 @@ Choix de l'editeur du message normé de commit ( nb on pourrait utiliser sublime
 
 > vi 
 
-On e'marre l'éditeur vi .
+On démarre l'éditeur vi .
 
 > i 
 
