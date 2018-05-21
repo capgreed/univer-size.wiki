@@ -1,5 +1,3 @@
-# I) Installation de l'environnement de développement sur mac :
-
 ## a) Installation de git sur sa machine
 
 Il faut aller sur ;
