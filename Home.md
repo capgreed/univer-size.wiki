@@ -49,10 +49,6 @@ puis naviguez dans le terminal jusqu'a l'adresse de ce dossier git et tapez ;
 
 Ce dossier sera maintenant votre repository git central pour le projet !
 
-> git add *
-
-cette commande vous permettra de créer un dossier git visible ! ( ne pas l'oublier )
-
 Maintenant il ne reste plus qu'a downloader le projet a travers git , pour cela taper ;
 
 > git clone https://github.com/capgreed/univer-size.git
