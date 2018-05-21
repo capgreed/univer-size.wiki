@@ -37,3 +37,11 @@ Permet de switcher de la branche sur laquelle on est sur sur la branche changes#
 > git checkout master
 
 Permet de revenir sur la branche principale .
+
+> gitk 
+
+Permet de démarrer le Visualiseur graphique des branches .
+
+> git pull 
+
+Permet de récupérer sur le repository distant tous les changements qui ont été fait par les autres développeurs  ( elle fait la meme chose que git fetch + git merge ) .
