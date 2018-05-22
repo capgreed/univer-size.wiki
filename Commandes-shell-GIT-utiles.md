@@ -60,6 +60,15 @@ Permet d'envoyer sur le repository distant tous les changements qui ont été fa
 
 Fait revenir le projet au moment du plus récent commit .
 
+> git stash
+
+Pour mettre en "memoire" des changements non commités dans une branche , afin de pouvoir faire des modifications rapides dans une autre branche . ( En effet on ne peut pas changer de branche avant d'avoir commité les changements qu'on a fait dedans ! Et si on est pas assez sur de ces changements, il serait périlleux de les commiter avant d'avoir le temps de les tester !) .
+
+> git stash apply
+
+Quand on est revenu dans la branche dans laquelle on travaillais , cette commande permet de faire " réapparaitre " les changements non encore commités qu'on avait fait .
+
+
 ## b) Modification des messages de commits ( uniquement APRES avoir commité ! )
 
 > git log
