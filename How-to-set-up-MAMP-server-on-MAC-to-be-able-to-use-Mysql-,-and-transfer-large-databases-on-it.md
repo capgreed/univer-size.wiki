@@ -49,3 +49,9 @@ Then go back to your terminal and type ,
 > /Applications/MAMP/library/bin/mysql -u root -p bat < /the path to where your sql file is in your computer /bat.sql
 a command line prompt will appear asking you to type in your password ( enter the NEW password you juts set up ) .
 And voila ! Your large database in in your phpmyadmin 'bat' database !
+
+
+
+ps ; the following link has been very useful for the edition of this wiki page 
+
+http://nickhardeman.com/308/export-import-large-database-using-mamp-with-terminal/
