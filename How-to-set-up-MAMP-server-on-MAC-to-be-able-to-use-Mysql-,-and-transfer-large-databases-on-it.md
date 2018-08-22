@@ -21,7 +21,7 @@ Open your terminal and type ;
 
 > /Applications/MAMP/Library/bin/mysqladmin -u root -p password {your new password without quote marks}
 
-then a command line prompt will appear telling you to enter a password , you'll need to enter the OLD password for mysql so 'root' or blank if there was't any password set 
+then a command line prompt will appear telling you to enter a password , you'll need to enter the OLD password for mysql so 'root' or blank if there wasn't any password set 
 
 You can check the old password here ;
 
