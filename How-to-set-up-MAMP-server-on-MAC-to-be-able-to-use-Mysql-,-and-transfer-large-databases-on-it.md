@@ -47,7 +47,8 @@ Now you must execute the upload of the database to your installation of phpmyadm
 Then go back to your terminal and type ,
 
 > /Applications/MAMP/library/bin/mysql -u root -p bat < /the path to where your sql file is in your computer /bat.sql
-a command line prompt will appear asking you to type in your password ( enter the NEW password you juts set up ) .
+
+A command line prompt will appear asking you to type in your password ( enter the NEW password you juts set up ) .
 And voila ! Your large database in in your phpmyadmin 'bat' database !
 
 
